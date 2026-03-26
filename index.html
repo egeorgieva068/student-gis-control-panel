@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<title>Student GIS Control Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Student GIS Control Panel</h1>
+
+<label>Въведете име:</label>
+<input type="text" id="nameInput">
+<button onclick="showMessage()">Покажи съобщение</button>
+<p id="message"></p>
+
+<button onclick="showPanel()">Покажи панел</button>
+<button onclick="hidePanel()">Скрий панел</button>
+
+<div id="panel" class="panel hidden">
+<p>Map will be displayed here</p>
+<p id="layerText">Layer: Cities</p>
+<p>Scale: 1:50000</p>
+<button onclick="changeLayer()">Смени слой</button>
+</div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
